@@ -42,5 +42,8 @@
   "browserslist": [
     "> 1%",
     "last 2 versions"
-  ]
+  ],
+  "overrides": {
+    "node-forge": "1.4.1"
+  }
 }
